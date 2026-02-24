@@ -1,0 +1,16 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Provider binaries (VERY IMPORTANT)
+*.exe
+
+# Windows OS files
+Thumbs.db
+Desktop.ini
+
+# Mac OS files
+.DS_Store
